@@ -17,7 +17,7 @@
   "homepage": "https://github.com/loadero/examples#readme",
   "dependencies": {
     "chromedriver": "119.0.1",
-    "geckodriver": "4.3.3",
+    "geckodriver": "4.5.1",
     "nightwatch": "3.16.0"
   }
 }
